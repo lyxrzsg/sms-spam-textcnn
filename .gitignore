@@ -1,0 +1,10 @@
+data/
+results/
+output/
+tmp/
+__pycache__/
+*.pyc
+.venv/
+*.zip
+*.pdf
+build_report.py
